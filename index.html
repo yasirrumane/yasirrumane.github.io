@@ -147,6 +147,12 @@ h3{font-family:var(--serif);font-size:1.3rem;line-height:1.25;margin:0 0 .2rem}
 .chips li.strong{background:color-mix(in srgb,var(--teal) 16%,var(--surface2));border-color:var(--teal);font-weight:600}
 .chips li.strong::after{content:" - strong";font-weight:400;color:var(--muted);font-size:.8rem}
 
+.pill{display:inline-block;padding:.15rem .6rem;border-radius:999px;background:var(--surface2);border:1px solid var(--rule);font-size:.8rem;color:var(--muted);margin:0 .35rem .6rem 0}
+.pill.sim{color:var(--amber);border-color:color-mix(in srgb,var(--amber) 50%,var(--rule))}
+.cert h3{font-size:1.1rem}
+.cert .meta{margin-bottom:.5rem}
+.more{margin:1.2rem 0 0;color:var(--muted);font-size:.95rem}
+
 /* education */
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
 .badge{display:grid;place-items:center;width:2.6rem;height:2.6rem;border-radius:12px;background:var(--surface2);border:1px solid var(--rule);margin-bottom:.8rem;font-size:1.3rem}
@@ -189,6 +195,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
+      <a href="#certifications">Certifications</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -322,6 +329,46 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
     </div>
   </section>
 
+  <section class="block" id="certifications">
+    <div class="wrap">
+      <div class="head reveal"><h2>Certifications</h2><p>Cybersecurity and networking</p></div>
+      <div class="grid3">
+        <div class="card cert tilt reveal">
+          <span class="pill sim">Job simulation</span><span class="pill">Jun 2026</span>
+          <h3>Mastercard Cybersecurity Job Simulation</h3>
+          <p class="meta">Forage</p>
+        </div>
+        <div class="card cert tilt reveal">
+          <span class="pill sim">Job simulation</span><span class="pill">May 2026</span>
+          <h3>Deloitte Australia Cyber Job Simulation</h3>
+          <p class="meta">Forage</p>
+        </div>
+        <div class="card cert tilt reveal">
+          <span class="pill">Course</span><span class="pill">May 2026</span>
+          <h3>Cisco Networking Basics</h3>
+          <p class="meta">Cisco</p>
+        </div>
+        <div class="card cert tilt reveal">
+          <span class="pill">Program</span><span class="pill">Mar 2026</span>
+          <h3>Honeywell Future Skills Edge Program: Cybersecurity</h3>
+          <p class="meta">Honeywell Technologies</p>
+          <p class="meta">Skills: Web Application Security, Threat Analysis</p>
+        </div>
+        <div class="card cert tilt reveal">
+          <span class="pill">Course</span><span class="pill">Mar 2026</span>
+          <h3>Cyber Security Fundamentals</h3>
+          <p class="meta">IBM SkillsBuild, Student Ambassador Program</p>
+        </div>
+        <div class="card cert tilt reveal">
+          <span class="pill">Course</span><span class="pill">Mar 2026</span>
+          <h3>Introduction to Cybersecurity</h3>
+          <p class="meta">Cisco</p>
+        </div>
+      </div>
+      <p class="more reveal">Also completed: IBM SkillsBuild Project Management Fundamentals and Fundamentals of Artificial Intelligence (2024).</p>
+    </div>
+  </section>
+
   <section class="block" id="education">
     <div class="wrap">
       <div class="head reveal"><h2>Education and recognition</h2></div>
@@ -447,7 +494,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
         }
       });
     },{rootMargin:'-45% 0px -50% 0px'});
-    ['experience','projects','skills','education','contact'].forEach(function(id){ var s=document.getElementById(id); if(s)nio.observe(s); });
+    ['experience','projects','skills','certifications','education','contact'].forEach(function(id){ var s=document.getElementById(id); if(s)nio.observe(s); });
   }
 
   /* typed role line */
